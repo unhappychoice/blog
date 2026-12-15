@@ -144,7 +144,7 @@ GEM
     parallel (1.28.0)
     parslet (2.0.0)
     pkg-config (1.6.8)
-    prism (2.1.0)
+    prism (2.3.0)
     public_suffix (7.1.0)
     racc (1.8.1)
     rack (3.1.24)
