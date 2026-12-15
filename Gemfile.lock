@@ -27,7 +27,7 @@ GEM
     connection_pool (3.0.3)
     contracts (0.17.3)
     dotenv (3.2.0)
-    drb (2.2.3)
+    drb (2.3.0)
     em-websocket (0.5.3)
       eventmachine (>= 0.12.9)
       http_parser.rb (~> 0)
